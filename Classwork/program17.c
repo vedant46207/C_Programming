@@ -1,20 +1,25 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-int main()
-{
-    int iValue = 0 ;
+int main(){
+    int iValue1 =0;
+    int iValue2 =0;
 
-    printf("Enter number : \n");
-    scanf("%d", &iValue);
-
-    if ((iValue % 2) == 0 ){
-        printf("Even number \n");
+    printf("Enter first number :\n");
+    if(scanf("%d", &iValue1)!= 1){
+        fprintf(stderr, "Invalid Input\n");
+        return EXIT_FAILURE;
     }
-    else{
-        printf("Odd number \n");
+    printf("Enter second number :\n");
+    if(scanf("%d", &iValue2)!= 1){
+        fprintf(stderr, "Invalid Input\n");
+        return EXIT_FAILURE;
     }
 
+    if(iValue1 > iValue2){
+        printf("%d is greater than %d\n", iValue1, iValue2);
+    }
+    else printf("%d is greater than %d\n", iValue2, iValue1);
     return EXIT_SUCCESS;
 
 }

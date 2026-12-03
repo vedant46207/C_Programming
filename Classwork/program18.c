@@ -1,26 +1,28 @@
 #include<stdio.h>
 #include<stdlib.h>
 
-void CheckEven(int iNo){
-    if ((iNo % 2) == 0 ){
-        printf("Even number \n");
-    }
-    else{
-        printf("Odd number \n");
-    }
+int Maximum(int iNo1, int iNo2){
+    if (iNo1 > iNo2 ) return iNo1 ;
+    else return iNo2 ;
 }
+int main(){
+    int iValue1 =0;
+    int iValue2 =0;
+    int iResult =0;
 
-int main()
-{
-    int iValue = 0 ;
+    printf("Enter first number : \n");
+    if(scanf("%d", iValue1)!=1){
+        fprintf(stderr, "Invalid Input \n");
+        return EXIT_FAILURE;
+    }
+    printf("Enter second number : \n");
+    if(scanf("%d", iValue2)!=1){
+        fprintf(stderr, "Invalid Input \n");
+        return EXIT_FAILURE;
+    }
 
-    printf("Enter number : \n");
-    scanf("%d", &iValue);
-
-    CheckEven(iValue); 
-
-    
-
+    iResult = Maximum(iValue1, iValue2);
+    printf("Maximum is : %d", iResult);
     return EXIT_SUCCESS;
 
 }

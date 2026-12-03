@@ -1,24 +1,19 @@
-#include "Header.h"   //find out why double quotes
-int main(){
-    int iValue1=0 , iValue2=0  , iResult=0 ;
+#include<stdio.h>
+#include<stdlib.h>
+/*
+%[^'\n']s
 
-    printf("Enter first number : \n");
-    if(scanf("%d", &iValue1) != 1){
-      fprintf(stderr, "Unable to proceed as input is invalid \n");
+this means that stop taking input when next line
+means stop taking input till user press enter
+so this will include spaces
 
-      return EXIT_FAILURE;
-    }
-    printf("Enter second number : \n");
-    if(scanf("%d", &iValue2) != 1){
-      fprintf(stderr, "Unable to proceed as input is invalid \n");
+ */
+int main (){
+    char sName [40];
+    printf("Enter your name :\n");
+    scanf("%[^'\n']s", sName);
 
-      return EXIT_FAILURE;
-    }
+    printf("Welcome :%s\n", sName);
+    return EXIT_SUCCESS;
 
-
-    iResult = Addition(iValue1, iValue2); 
-    printf("Addition is : %d\n", iResult );
-
-    return EXIT_SUCCESS; 
 }
-

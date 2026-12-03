@@ -1,49 +1,15 @@
-/*
+#include<stdio.h>
+#include<stdlib.h>
 
-Step 1 : Understand the problem statement 
-Step 2 : Write the algorithm
-Step 3 : Decide the programming language 
-Step 4 : Write the program
-Step 5 : Test the program 
-
-*/
-//////////////////////////////////////////////////////////////
-//
-// Step 1 : Understand the problem statement
-//          User is going to enter any two integers
-//          And we have to perform addition
-//
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// Step 2 : Write the algorithm
-/*
-     START
-       Accept first number as No1
-       Accept first number as No2
-       Create the variable as Ans to store the result 
-       Perform the addition and store into Ans 
-       Display the result from Ans
-
-     END 
-*/           
-//////////////////////////////////////////////////////////////
-//
-//Step 3 : Decide the programming language 
-//         We decide C programming 
-//
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-//
-//Step 4 : Write the program
-//
-//////////////////////////////////////////////////////////////
-
-#include <stdio.h>
+//1 st problem solved
 int main(){
-    int iValue1 = 10, iValue2 = 11, iResult =0;
-    iResult = iValue2+iValue1; //Business logic 
-    printf("%d\n", iResult );
+    int iValue1 = 10, iValue2 = 11, iResult = 0;
+    iResult = iValue1 + iValue2 ; 
+    printf("%d\n", iResult);
 
-    return 0; //return0 indicates sucess of OS
+    return EXIT_SUCCESS;
 }
-
+/*
+▲ Classwork main › ./myexe
+21
+*/

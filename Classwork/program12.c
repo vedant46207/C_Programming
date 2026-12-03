@@ -1,19 +1,23 @@
 #include<stdio.h>
 #include<stdlib.h>
-int main()
-{
-     
+#include<stdbool.h>
 
-    int no = 0; 
+bool checkEvenOdd(int iNo){
+    return (iNo%2 == 0);
+}
+int main(){
 
-    printf("enter number:  \n"); 
-    if (scanf("%d", &no) != 1){
-      fprintf(stderr,"INVALID INPUT");
-      return EXIT_FAILURE;
+    int iValue = 0;
+    int bRet =0;
 
+    printf("Enter number :\n");
+    if(scanf("%d", &iValue)!= 1){
+        fprintf(stderr, "INVALID INPUT\n");
+        return EXIT_FAILURE;
     }
-    printf("Input is valid\n");
-
+    bRet = checkEvenOdd(iValue);
+    if(bRet == true ) printf("EVEN\n");
+    else printf("ODD\n");
 
     return EXIT_SUCCESS;
 }

@@ -1,67 +1,26 @@
-#include <stdio.h>
-#include <stdlib.h>
-//////////////////////////////////////////////////////////////
-//
-//Function Name : Addition
-//Input         : Integer, Integer
-//Output        : Integer
-//Description   : perform addition 
-//Date          : 04/10/2026
-//Author        : Vedant Kalidas Barne
-//
-//////////////////////////////////////////////////////////////
-int Addition(
-  int iNo1,  //first input
-  int iNo2  //second input 
-)
-{
+#include<stdio.h>
+#include<stdlib.h>
+/*
+prints only first word 
+when we enter space it stops taking input
+we will fix this in next code
 
-  int iAns = 0;
-
-  iAns = iNo1+iNo2;//Business logic 
-
-  return iAns;
-}
-//////////////////////////////////////////////////////////////
-//
-//Entery point of application 
-//
-//////////////////////////////////////////////////////////////
+*/
 int main(){
-    int iValue1=0 , iValue2=0  , iResult=0 ;
+    char sName [40];
+    printf("Enter your name :\n");
+    scanf("%s", sName);
 
-    printf("Enter first number : \n");
-    if(scanf("%d", &iValue1) != 1){
-      fprintf(stderr, "Unable to proceed as input is invalid \n");
-
-      return EXIT_FAILURE;
-    }
-    printf("Enter second number : \n");
-    if(scanf("%d", &iValue2) != 1){
-      fprintf(stderr, "Unable to proceed as input is invalid \n");
-
-      return EXIT_FAILURE;
-    }
-
-
-    iResult = Addition(iValue1, iValue2); 
-    printf("Addition is : %d\n", iResult );
-
-    return EXIT_SUCCESS; 
+    printf("Welcome : %s\n",sName );
+    return EXIT_SUCCESS;
 }
-//////////////////////////////////////////////////////////////
-//
-//          Step 5 : Test the program 
-//    Tested test cases
-//----------------------------------------------
-//    input1    Input2    Output
-//----------------------------------------------
-//    10        11        21
-//    11        0         11
-//    0         11        11
-//    20        -9        11
-//   -9         20         11
-//   -20       -11        -31
-//
-//////////////////////////////////////////////////////////////
 
+/*
+Enter your name :
+Vedant
+Welcome : Vedant
+▲ Classwork main › ./myexe
+Enter your name :
+Vedant Barne
+Welcome : Vedant
+*/

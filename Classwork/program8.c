@@ -1,81 +1,15 @@
-/*
-
-Step 1 : Understand the problem statement 
-Step 2 : Write the algorithm
-Step 3 : Decide the programming language 
-Step 4 : Write the program
-Step 5 : Test the program 
-
-*/
-//////////////////////////////////////////////////////////////
-//
-// Step 1 : Understand the problem statement
-//          User is going to enter any two integers
-//          And we have to perform addition
-//
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-// Step 2 : Write the algorithm
-/*
-     START
-       Accept first number as No1
-       Accept first number as No2
-       Create the variable as Ans to store the result 
-       Perform the addition and store into Ans 
-       Display the result from Ans
-
-     END 
-*/           
-//////////////////////////////////////////////////////////////
-//
-//Step 3 : Decide the programming language 
-//         We decide C programming 
-//
-//////////////////////////////////////////////////////////////
-//////////////////////////////////////////////////////////////
-//
-//Step 4 : Write the program
-//
-//////////////////////////////////////////////////////////////
-
-#include <stdio.h>
-//////////////////////////////////////////////////////////////
-//
-//Function Name : Addition
-//Input         : Integer, Integer
-//Output        : Integer
-//Description   : performs addition 
-//Date          : 04/10/2026
-//Author        : Vedant Kalidas Barne
-//
-//////////////////////////////////////////////////////////////
-int Addition(int iNo1, int iNo2)
+#include<stdio.h>
+#include<stdlib.h>
+int main()
 {
+    int ret = 0; 
 
-  int iAns = 0;
+    int no = 0; 
 
-  iAns = iNo1+iNo2;//Business logic 
+    printf("enter number:  \n"); 
+    ret = scanf("%d", &no);
 
-  return iAns;
+    printf("Return Value is : %d\n", ret);
+
+    return EXIT_SUCCESS;
 }
-//////////////////////////////////////////////////////////////
-//
-//Entery point of application 
-//
-//////////////////////////////////////////////////////////////
-int main(){
-    int iValue1=0 , iValue2=0  , iResult=0 ;
-
-    printf("Enter first number : \n");
-    scanf("%d", &iValue1);
-    printf("Enter second number : \n");
-    scanf("%d", &iValue2);
-
-
-    iResult = Addition(iValue1, iValue2); 
-    printf("Addition is : %d\n", iResult );
-
-    return 0; //return0 indicates sucess of OS
-}
-
-//////////////////////////////////////////////////////////////

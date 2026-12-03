@@ -1,32 +1,28 @@
 #include<stdio.h>
 #include<stdlib.h>
-#include <stdbool.h>
-bool CheckEven(int iNo){
-    if ((iNo % 2) == 0 ){
-        return true;
-    }
-    else{
-        return false;
-    }
+
+float Avg (int iNo1 , int iNo2){
+    float avg = (float )iNo1 / (float )iNo2; 
+    return avg ;
 }
+int main(){
+    int iValue1 =0;
+    int iValue2 =0;
+    float fResult = 0.0f;
 
-int main()
-{
-    int iValue = 0 ;
-    bool bRet = false;
-
-    printf("Enter number : \n");
-    scanf("%d", &iValue);
-
-    bRet = CheckEven(iValue);
-
-    if(bRet == true){
-        printf("Even");
+    printf("Enter first number :\n");
+    if(scanf("%d", iValue1)!=1){
+        fprintf(stderr, "Invalid Input\n");
+        return EXIT_FAILURE;
     }
-    else{
-        printf("Odd");
+    printf("Enter second number :\n");
+    if(scanf("%d", iValue2)!=1){
+        fprintf(stderr, "Invalid Input\n");
+        return EXIT_FAILURE;
     }
+
+    fResult = Avg (iValue1, iValue2);
+    printf("avg is %f\n", fResult);
 
     return EXIT_SUCCESS;
-
 }
