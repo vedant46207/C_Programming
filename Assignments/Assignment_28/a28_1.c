@@ -8,10 +8,11 @@ Description     :     prints differnce of elements of array of n number where n 
 input           :     address(pointer), int
 output          :     int
 author name     :     Vedant Kalidas Barne
-date            :     28/11/2026    
+date            :     28/11/2026
 ........................................................................................................................      
 */
 int difference(int arr[], int iLength){
+
     int idiff = 0;
     int ieven = 0; 
     int iodd = 0;
