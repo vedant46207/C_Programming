@@ -158,6 +158,9 @@ int main()
     printf("Perfect numbers are :\n");
     DisplayPerfect(head);
 
+    free(ptr);
+    
+
 
 
     return EXIT_SUCCESS;
